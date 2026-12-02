@@ -2,6 +2,8 @@
 
 # Playden for PS4
 
+<p><strong>Archived (2026-12-02):</strong> The goal of having Wine available on PS4 as an app has been achieved. Further work is focused on <a href="https://github.com/jl-casella/OrbisDesk">OrbisDesk</a>, which is a better direction than continuing the PS4 porting work documented here. This repository remains available as an archive.</p>
+
 **Play your Steam library's Windows games on a jailbroken PS4.**
 
 This is a PS4 port of [Playden for PS5](https://github.com/leolobato/playden-ps5) by Leo Lobato. It runs as its own
